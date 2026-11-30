@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@babel/cli": "^8.1.0",
-    "@babel/core": "^8.1.2",
+    "@babel/core": "^8.1.3",
     "@babel/preset-env": "^8.0.7",
     "@babel/preset-typescript": "^8.0.7",
     "@biomejs/biome": "1.9.4",
@@ -48,7 +48,7 @@
     "babel-loader": "^10.1.1",
     "babel-plugin-polyfill-corejs3": "^1.0.0",
     "globals": "^17.14.0",
-    "secretlint": "^14.0.1",
+    "secretlint": "^14.1.0",
     "typescript": "^6.0.3",
     "webpack-bundle-analyzer": "^5.4.3"
   },
